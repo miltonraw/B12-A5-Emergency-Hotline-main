@@ -1,0 +1,15 @@
+.heart-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.call-history-list {
+    background-color: #FAFAFA;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.main-card-container {
+    background-color: #f5fff6;
+    padding: 50px 60px !important;
+}

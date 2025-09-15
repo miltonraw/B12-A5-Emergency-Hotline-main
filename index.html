@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Service Directory</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@3.6.0/dist/full.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body
+    class="bg-gradient-to-r from-blue-500 to-indigo-600 min-h-screen text-white"
+  >
+    <!-- Navbar -->
+    <nav
+      class="flex justify-between items-center p-4 bg-white text-black shadow-md"
+    >
+      <div class="flex items-center gap-2">
+        <img src="assets/logo.png" alt="Logo" class="w-8 h-8" />
+        <h1 class="text-xl font-bold">Emergency Service Directory</h1>
+      </div>
+      <div class="flex items-center gap-4">
+        <span>💗 <span id="heartCount">0</span></span>
+        <span>🪙 Coins: <span id="coinCount">100</span></span>
+        <span>📋 Copies: <span id="copyCount">0</span></span>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="bg-[linear-gradient(90deg,rgba(1,50,35,1)_0%,rgba(0,103,71,1)_50%,rgba(1,50,35,1)_100%)] text-white py-16 text-center"
+    >
+      <img src="assets/logo-dark.png" alt="Logo" class="mx-auto mb-6 h-16" />
+      <h1 class="text-3xl font-bold mb-4">Emergency Service Directory</h1>
+      <p class="text-lg">
+        Goverment Emergency Servives at Your Fingertip - A Project by Goverment
+        of the People's Republic of Bangladesh
+      </p>
+    </section>
+
+    <!-- Main Section -->
+    <main class="grid grid-cols-1 lg:grid-cols-3 gap-4 p-4 main-card-container">
+      <!-- Card Section -->
+      <section
+        class="lg:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-4"
+        id="cardContainer"
+      >
+        <!-- Cards will be injected by JS -->
+      </section>
+
+      <!-- History Section -->
+      <section class="bg-white text-black p-4 rounded shadow-md">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-xl font-bold flex items-center gap-2">
+            📜 Call History
+          </h3>
+          <button onclick="clearHistory()" class="btn btn-sm btn-error">
+            🗑️ Clear History
+          </button>
+        </div>
+        <ul id="historyList" class="space-y-2"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
